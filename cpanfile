@@ -1,4 +1,4 @@
-requires 'perl', '5.010';
+requires 'perl', '5.024';
 
 requires 'Class::Accessor::Lite', '0.05';
 requires 'List::Util';
