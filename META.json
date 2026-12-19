@@ -46,7 +46,7 @@
             "List::Util" : "0",
             "Scalar::Util" : "0",
             "parent" : "0",
-            "perl" : "5.010"
+            "perl" : "5.024"
          }
       },
       "test" : {
